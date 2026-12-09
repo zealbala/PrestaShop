@@ -4724,16 +4724,16 @@
         },
         {
             "name": "prestashop/blockwishlist",
-            "version": "v4.0.0",
+            "version": "v4.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PrestaShop/blockwishlist.git",
-                "reference": "3da71216f920910265cf78b806dccea5eb2aca23"
+                "reference": "0379a1952970a8ddf06b1701984c5e72e4394c73"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PrestaShop/blockwishlist/zipball/3da71216f920910265cf78b806dccea5eb2aca23",
-                "reference": "3da71216f920910265cf78b806dccea5eb2aca23",
+                "url": "https://api.github.com/repos/PrestaShop/blockwishlist/zipball/0379a1952970a8ddf06b1701984c5e72e4394c73",
+                "reference": "0379a1952970a8ddf06b1701984c5e72e4394c73",
                 "shasum": ""
             },
             "require-dev": {
@@ -4764,9 +4764,10 @@
             "homepage": "https://github.com/PrestaShop/blockwishlist",
             "support": {
                 "issues": "https://github.com/PrestaShop/blockwishlist/issues",
-                "source": "https://github.com/PrestaShop/blockwishlist/tree/v4.0.0"
+                "source": "https://github.com/PrestaShop/blockwishlist/tree/v4.0.2"
             },
-            "time": "2026-07-02T09:36:57+00:00"
+            "time": "2026-12-08T12:28:58+00:00",
+            "published-time": "2026-12-08T12:52:06+00:00"
         },
         {
             "name": "prestashop/circuit-breaker",
@@ -5253,16 +5254,16 @@
         },
         {
             "name": "prestashop/hummingbird",
-            "version": "v2.1.2",
+            "version": "v2.1.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PrestaShop/hummingbird.git",
-                "reference": "4e52b64d3c772f19d9974409b73d55fb532e9e22"
+                "reference": "ddb25b9ebe8bebfb83af0a1cb964ee10d245c1e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PrestaShop/hummingbird/zipball/4e52b64d3c772f19d9974409b73d55fb532e9e22",
-                "reference": "4e52b64d3c772f19d9974409b73d55fb532e9e22",
+                "url": "https://api.github.com/repos/PrestaShop/hummingbird/zipball/ddb25b9ebe8bebfb83af0a1cb964ee10d245c1e6",
+                "reference": "ddb25b9ebe8bebfb83af0a1cb964ee10d245c1e6",
                 "shasum": ""
             },
             "require-dev": {
@@ -5287,9 +5288,10 @@
             "description": "Hummingbird development theme for PrestaShop",
             "support": {
                 "issues": "https://github.com/PrestaShop/hummingbird/issues",
-                "source": "https://github.com/PrestaShop/hummingbird/tree/v2.1.2"
+                "source": "https://github.com/PrestaShop/hummingbird/tree/v2.1.3"
             },
-            "time": "2026-09-24T16:57:55+00:00"
+            "time": "2026-12-08T13:15:30+00:00",
+            "published-time": "2026-12-08T15:19:30+00:00"
         },
         {
             "name": "prestashop/pagesnotfound",
@@ -5808,7 +5810,8 @@
             "support": {
                 "source": "https://github.com/PrestaShop/ps_contactinfo/tree/v3.3.3"
             },
-            "time": "2025-01-22T14:29:18+00:00"
+            "time": "2025-01-22T14:29:18+00:00",
+            "published-time": "2025-01-22T14:34:59+00:00"
         },
         {
             "name": "prestashop/ps_crossselling",
